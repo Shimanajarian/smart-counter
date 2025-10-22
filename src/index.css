@@ -1,0 +1,54 @@
+body{
+    text-align: right;
+}
+body[data-theme="dark"]{
+background-color: #121212;
+color: #ffffff;
+
+}
+
+body[data-theme="light"]{
+background-color: #fff;
+color: #333;
+
+}
+
+
+.icon-theme{
+  margin: 20px;  
+border: none;
+outline: none;
+width: 40px;
+height: 40px;
+border-radius: 80%;
+}
+
+.counter{
+
+display: flex;
+flex-direction: column;
+margin: 150px auto;
+align-items: center;
+justify-content: center;
+  
+   
+}
+
+.control-count button{
+margin-top: 40px;
+border: none;
+width: 80px;
+height: 50px;
+font-size: 22px;
+border-radius:20px;
+margin-right: 20px;
+
+}
+
+
+.timer{
+    text-align: center;
+    font-size: 40px;
+    font-style: italic;
+
+}
